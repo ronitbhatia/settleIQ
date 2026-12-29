@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "uk-t1-illustrative-2027-10-12",
+  "synthetic": true,
+  "description": "Fictional UK post-trade record set. No actual trades, entities, identifiers or deadlines.",
+  "settings": {
+    "asOf": "2027-10-12T15:00:00+01:00",
+    "timezone": "Europe/London",
+    "calendarOffset": "+01:00",
+    "cutoffLocal": "16:00",
+    "cycle": 1,
+    "businessCalendar": [
+      "2027-10-11",
+      "2027-10-12",
+      "2027-10-13",
+      "2027-10-14",
+      "2027-10-15"
+    ]
+  },
+  "records": [
+    {
+      "id": "TRD-001",
+      "ticker": "SYN01",
+      "counterparty": "Example Counterparty A",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-001",
+        "quantity": 1125,
+        "priceMinor": 837,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1125,
+        "priceMinor": 837,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T09:00:00+01:00"
+    },
+    {
+      "id": "TRD-002",
+      "ticker": "SYN02",
+      "counterparty": "Example Counterparty B",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-002",
+        "quantity": 1250,
+        "priceMinor": 874,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1150,
+        "priceMinor": 874,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T15:30:00+01:00"
+    },
+    {
+      "id": "TRD-003",
+      "ticker": "SYN03",
+      "counterparty": "Example Counterparty C",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-003",
+        "quantity": 1375,
+        "priceMinor": 911,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1375,
+        "priceMinor": 911,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "missing",
+      "scenarioReadyAt": "2027-10-12T17:00:00+01:00"
+    },
+    {
+      "id": "TRD-004",
+      "ticker": "SYN04",
+      "counterparty": "Example Counterparty A",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-004",
+        "quantity": 1500,
+        "priceMinor": 948,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1500,
+        "priceMinor": 948,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "pending",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-13T11:00:00+01:00"
+    },
+    {
+      "id": "TRD-005",
+      "ticker": "SYN05",
+      "counterparty": "Example Counterparty B",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-005",
+        "quantity": 1625,
+        "priceMinor": 985,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1625,
+        "priceMinor": 995,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T15:45:00+01:00"
+    },
+    {
+      "id": "TRD-006",
+      "ticker": "SYN06",
+      "counterparty": "Example Counterparty C",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-006",
+        "quantity": 1750,
+        "priceMinor": 1022,
+        "currency": "EUR"
+      },
+      "allocation": {
+        "quantity": 1750,
+        "priceMinor": 1022,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-13T17:00:00+01:00"
+    },
+    {
+      "id": "TRD-007",
+      "ticker": "SYN07",
+      "counterparty": "Example Counterparty A",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-007",
+        "quantity": 1875,
+        "priceMinor": 1059,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 1875,
+        "priceMinor": 1059,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T15:20:00+01:00"
+    },
+    {
+      "id": "TRD-008",
+      "ticker": "SYN08",
+      "counterparty": "Example Counterparty B",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-007",
+        "quantity": 2000,
+        "priceMinor": 1096,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 2000,
+        "priceMinor": 1096,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T15:20:00+01:00"
+    },
+    {
+      "id": "TRD-009",
+      "ticker": "SYN09",
+      "counterparty": "Example Counterparty C",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-009",
+        "quantity": 2125,
+        "priceMinor": 1133,
+        "currency": "EUR"
+      },
+      "allocation": {
+        "quantity": 2125,
+        "priceMinor": 1133,
+        "currency": "EUR"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T11:00:00+01:00"
+    },
+    {
+      "id": "TRD-010",
+      "ticker": "SYN10",
+      "counterparty": "Example Counterparty A",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-010",
+        "quantity": 2250,
+        "priceMinor": 1170,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 2250,
+        "priceMinor": 1170,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T12:00:00+01:00"
+    },
+    {
+      "id": "TRD-011",
+      "ticker": "SYN11",
+      "counterparty": "Example Counterparty B",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-011",
+        "quantity": 2375,
+        "priceMinor": 1207,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": null,
+        "priceMinor": null,
+        "currency": null
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T16:00:00+01:00"
+    },
+    {
+      "id": "TRD-012",
+      "ticker": "SYN12",
+      "counterparty": "Example Counterparty C",
+      "tradeDate": "2027-10-11",
+      "execution": {
+        "executionRef": "EXEC-012",
+        "quantity": 2500,
+        "priceMinor": 1244,
+        "currency": "GBP"
+      },
+      "allocation": {
+        "quantity": 2500,
+        "priceMinor": 1244,
+        "currency": "GBP"
+      },
+      "confirmationStatus": "confirmed",
+      "ssiStatus": "valid",
+      "scenarioReadyAt": "2027-10-12T14:00:00+01:00"
+    }
+  ]
+}

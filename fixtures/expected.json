@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "totalRecords": 12,
+    "unresolved": 8,
+    "flags": 8,
+    "clean": 4,
+    "readinessPct": 33.3,
+    "acknowledged": 0,
+    "resolved": 0,
+    "critical": 4,
+    "high": 4,
+    "medium": 0
+  },
+  "cases": [
+    {
+      "recordId": "TRD-002",
+      "flags": [
+        "QUANTITY_MISMATCH"
+      ],
+      "severityT1": "High",
+      "severityT2": "Medium"
+    },
+    {
+      "recordId": "TRD-003",
+      "flags": [
+        "MISSING_SSI"
+      ],
+      "severityT1": "Critical",
+      "severityT2": "High"
+    },
+    {
+      "recordId": "TRD-004",
+      "flags": [
+        "PENDING_CONFIRMATION"
+      ],
+      "severityT1": "High",
+      "severityT2": "Medium"
+    },
+    {
+      "recordId": "TRD-005",
+      "flags": [
+        "PRICE_MISMATCH"
+      ],
+      "severityT1": "High",
+      "severityT2": "Medium"
+    },
+    {
+      "recordId": "TRD-006",
+      "flags": [
+        "CURRENCY_MISMATCH"
+      ],
+      "severityT1": "High",
+      "severityT2": "Medium"
+    },
+    {
+      "recordId": "TRD-007",
+      "flags": [
+        "DUPLICATE_REFERENCE"
+      ],
+      "severityT1": "Critical",
+      "severityT2": "High"
+    },
+    {
+      "recordId": "TRD-008",
+      "flags": [
+        "DUPLICATE_REFERENCE"
+      ],
+      "severityT1": "Critical",
+      "severityT2": "High"
+    },
+    {
+      "recordId": "TRD-011",
+      "flags": [
+        "MISSING_ALLOCATION"
+      ],
+      "severityT1": "Critical",
+      "severityT2": "High"
+    }
+  ],
+  "simulator": {
+    "T1": {
+      "deadline": "2027-10-12T16:00:00+01:00",
+      "onTime": 9,
+      "late": 3,
+      "unknown": 0,
+      "lateRecordIds": [
+        "TRD-003",
+        "TRD-004",
+        "TRD-006"
+      ]
+    },
+    "T2": {
+      "deadline": "2027-10-13T16:00:00+01:00",
+      "onTime": 11,
+      "late": 1,
+      "unknown": 0,
+      "lateRecordIds": [
+        "TRD-006"
+      ]
+    }
+  },
+  "afterValidSsiCorrectionTRD003": {
+    "unresolved": 7,
+    "critical": 3,
+    "readinessPct": 41.7,
+    "resolved": 1
+  },
+  "afterReset": {
+    "unresolved": 8,
+    "critical": 4,
+    "readinessPct": 33.3,
+    "auditEvents": 0
+  }
+}

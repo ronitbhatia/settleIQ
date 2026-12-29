@@ -1,0 +1,19 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.DS_Store
+.env*
+
+# Local interview handoff and correspondence
+CODEX_PROMPT.md
+README_HANDOFF.md
+docs/08_DEMO_AND_FOLLOWUP.md
+# Retain internal build instructions and research locally
+AGENTS.md
+docs/01_PRODUCT.md
+docs/02_ARCHITECTURE.md
+docs/04_UX.md
+docs/05_TESTING.md
+docs/06_DEPLOYMENT.md
+docs/07_RESEARCH.md
